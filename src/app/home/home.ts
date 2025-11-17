@@ -1,13 +1,14 @@
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute,RouterLink,RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [RouterLink,RouterLinkActive],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
 export class Home implements OnInit {
+  //variables de clase que son atributos
   nom="Pepe"
   cognoms=""
   ruta_url="/user"
@@ -23,4 +24,9 @@ export class Home implements OnInit {
   }
   //poner entre llaves en el home.html
   //<a [routerlink]="ruta_url">Ruta Variable</a>
+  count=0;
+  clickMe(){
+    //Aqui cogemos el atributo de la clase con el this
+    this.count++;
+  }
 }

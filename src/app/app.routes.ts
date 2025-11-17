@@ -11,11 +11,11 @@ export const routes: Routes = [
         loadComponent: () =>
             import('./home/home').then(m => m.Home)
     },
-        {
-            //despues del home ponemos las variables de los parametros de entrada
+    {
+        //despues del home ponemos las variables de los parametros de entrada
         path: "home/:nom/:cognoms",
         loadComponent: () =>
-            import('./home/home').then(m => m.Home)
+        import('./home/home').then(m => m.Home)
     },
         {
         path: "**",

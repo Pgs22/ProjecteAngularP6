@@ -1,9 +1,18 @@
-<p>home que tal</p>
+<p>home que tal estoy en home
 <h1>Hola {{nom}} {{cognoms}}</h1>
-<a routerlink="/user">User </a>
+<!--ponemos una carpeta dentro de public que se llame img y dentro las imagenes-->
+<!--Para que no se muestre siempre la imagen usar un if-->
+
+@if (count>3){
+    <img src="/img/descarga.jpg"/>
+}
+<!--cogemos el (click)="nombreDelBoton que usaremos para el home.ts-->
+<button (click)="clickMe()">click {{count}}</button>
+<a routerLink="/user">User </a>
 <br />
-<a [routerlink]="ruta_url">Ruta Variable</a>
+<a [routerLink]="ruta_url">Ruta Variable</a>
 <br />
-<a routerlink="/home" routerLinkActive="actiu"> HOME </a>
+<a routerLink="/home" routerLinkActive="actiu"> HOME </a>
+
 
 
